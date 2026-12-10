@@ -1,0 +1,26 @@
+# Local data: chat history and long-term memory (never commit)
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+.webui_secret_key
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

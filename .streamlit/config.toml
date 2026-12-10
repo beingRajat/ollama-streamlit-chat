@@ -1,0 +1,6 @@
+[server]
+# Only this machine can open the app (Streamlit listens on all interfaces by default).
+address = "127.0.0.1"
+
+[browser]
+gatherUsageStats = false
