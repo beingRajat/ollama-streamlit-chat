@@ -139,3 +139,7 @@ Installing Tailscale on Windows requires administrator rights.
 Chat history and memory never leave your machine except as requests to your own model server. They are
 stored in `chat.db` (this app) and `%LOCALAPPDATA%\open-webui` (Open WebUI), and are excluded from version
 control.
+
+## License
+
+Released under the [MIT License](LICENSE).
